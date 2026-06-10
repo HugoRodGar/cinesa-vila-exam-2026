@@ -1,9 +1,11 @@
 package edu.iesam.features.movies.data;
 
 import edu.iesam.features.movies.domain.Movie;
+import edu.iesam.features.movies.domain.MovieRepository;
+
 import java.util.ArrayList;
 
-public class MovieDataRepository implements MovieDataRepository {
+public class MovieDataRepository implements MovieRepository {
 
     private MovieMemLocalDataSource movieMemLocalDataSource;
 
