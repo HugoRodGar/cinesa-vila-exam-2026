@@ -7,6 +7,5 @@ public interface MovieRepository {
     ArrayList<Movie> getMovies();
     void saveMovie(Movie movie);
     void deleteMovie(String id);
-    Movie getMovie(String id);
 
 }
