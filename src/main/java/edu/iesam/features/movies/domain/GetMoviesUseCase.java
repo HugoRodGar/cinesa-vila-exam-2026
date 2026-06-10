@@ -11,7 +11,7 @@ public class GetMoviesUseCase {
     }
 
     public ArrayList<Movie> execute() {
-        movieRepository.getMovies();
+        return movieRepository.getMovies();
     }
 
 }
